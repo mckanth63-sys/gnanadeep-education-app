@@ -13,26 +13,32 @@ A mobile-first learning project intended to provide free, accessible educational
 - Offline-friendly access on Android phones and computers.
 - Teacher, headmaster, student and parent experiences, with administration restricted to the Super Admin.
 
-## Release and verification status
+## Verified preparation artifact
 
-This repository is the project landing repository. The verified repository contents must not be confused with the full GNANADEEP application release.
+A separate Library artifact named `GNANADEEP_MASTER_PREP_v10_LINK_REPAIR_CANDIDATE.zip` was located and checked.
 
-- The current repository contains this README only; the executable Master HTML and application source have not yet been committed here.
-- The historical `GNANADEEP_MASTER_PREP_v57.zip` was previously integrity-checked, but it is not the v65/v66/v67 release and must not be relabelled as the current app.
-- The exact executable v67 package (or the complete matching v65 + v66 + v67 chain), including the complete Migration 027 SQL and matching backend source, is still required for a trustworthy release audit.
-- Live PostgreSQL, login/roles, backup/restore, public app hosting, Android Chrome and offline behaviour must be tested before they are described as production-ready.
+- Size: 3,211,737 bytes.
+- SHA-256: `34def409ef237dbd75049fe071ea2f8fcfc49eee9a67f4645ebc955cf75b23cf`.
+- ZIP integrity: PASS; 127 entries.
+- Static backend test command (`npm test`): PASS.
+- Four key HTML entry pages checked: 124 local links, 0 missing.
+- Static checks cover syntax, portal/source integrity, PWA file/link/cache exclusions and role-boundary source rules.
+
+**Important boundary:** v10 is a link-repair candidate based on the v9 preparation package. These checks are static only. They do not prove PostgreSQL migrations execute, live login or authorization works, cloud sync/backup works, HTTPS hosting is deployed, or Android Chrome/PWA/offline/TTS playback works.
+
+## Release and repository status
+
+This GitHub repository is currently a project landing page; it does not yet contain the complete application source tree. The v10 ZIP is separately preserved in the ChatGPT Library and has not been uploaded to this repository.
+
+The historical `GNANADEEP_MASTER_PREP_v57.zip` is a separate old source tree and must not be relabelled as v67. The exact executable v67 package (or matching v65 + v66 + v67 chain), including complete Migration 027 SQL and matching backend source, remains unestablished in the inspected Library evidence.
 
 ## Safety and release rule
 
-Do not enable production database changes, row-level security changes, uploads/downloads or antivirus scanning based only on reports or source maps. Preserve original release archives and verify source identity before integration.
+Do not enable production database changes, row-level security changes, uploads/downloads or antivirus scanning based only on reports or source maps. Preserve original release archives and verify source identity before integration. Do not enter real student personal data into an unverified prototype.
 
 ## Next release intake
 
-Preferred: add the complete `GNANADEEP_MASTER_PREP_v67.zip` and preserve the original unchanged.
-
-Alternative: add the exact v65 base archive, v66 increment and v67 increment together with their matching source maps and progress register.
-
-Once the matching source is available, validate archive integrity and hashes, reconcile the complete source tree, run static tests, and then perform isolated runtime and device tests.
+The v10 candidate must be preserved as its own version. Next, reconcile it against the later source and content artifacts, verify the full source tree, then perform isolated PostgreSQL/API, backup/restore, HTTPS hosting, desktop Chrome and Android Chrome/PWA/offline/TTS tests. Only after those gates pass should it be called a live student-ready app.
 
 ---
 **Project:** GNANADEEP EDUCATION APP – MALVEYKR ACADEMY 2026–27
